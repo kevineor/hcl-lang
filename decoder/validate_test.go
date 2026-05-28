@@ -170,6 +170,15 @@ wakka = 2
 							Start:    hcl.Pos{Line: 1, Column: 1, Byte: 0},
 							End:      hcl.Pos{Line: 1, Column: 12, Byte: 11},
 						},
+						Extra: lang.MissingRequiredAttributesDiagnosticExtra{
+							Kind:              "missingRequiredAttributes",
+							MissingAttributes: []string{"wakka"},
+							InsertAfterRange: hcl.Range{
+								Filename: "test.tf",
+								Start:    hcl.Pos{Line: 1, Column: 12, Byte: 11},
+								End:      hcl.Pos{Line: 1, Column: 12, Byte: 11},
+							},
+						},
 					},
 				},
 			},
